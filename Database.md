@@ -7,6 +7,7 @@
 |email| |
 |profile_img| |
 |token_facebook| |
+|id_facebook||
 |valid_facebook|tinyint(4)|
 |created| datetime |
 |modified| datetime |
