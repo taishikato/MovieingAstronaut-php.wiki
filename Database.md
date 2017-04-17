@@ -4,3 +4,8 @@
 |----|---|
 |id  | |
 |username||
+|email| |
+|profile_img| |
+|token_facebook| |
+|created| datetime |
+|modified| datetime |
