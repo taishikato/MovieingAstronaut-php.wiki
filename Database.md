@@ -1,16 +1,16 @@
 **`users`テーブル**
 
-| # |カラム名|型|
-|1 |----|---|
-|2 |id  | |
-|3 |username||
-|4 |email| |
-|5 |profile_img| |
-|6 |token_facebook| |
-|7 |id_facebook||
-|8 |valid_facebook|tinyint(4)|
-|9 |created| datetime |
-|10 |modified| datetime |
+カラム名|型|
+|----|---|
+|id  | |
+|username||
+|email| |
+|profile_img| |
+|token_facebook| |
+|id_facebook||
+|valid_facebook|tinyint(4)|
+|created| datetime |
+|modified| datetime |
 
 ```
 --
