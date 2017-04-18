@@ -6,9 +6,9 @@
 |username||
 |email| |
 |profile_img| |
-|token_facebook| |
-|id_facebook||
-|valid_facebook|tinyint(4)|
+|facebook_token| |
+|facebook_id||
+|facebook_valid|tinyint(4)|
 |created| datetime |
 |modified| datetime |
 
