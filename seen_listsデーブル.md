@@ -9,7 +9,6 @@
 |created| datetime |
 |modified| datetime |
 
-```
 --
 -- テーブルの構造 `seen_lists`
 --
@@ -17,6 +16,7 @@
 CREATE TABLE `seen_lists` (
   `id` int(11) NOT NULL,
   `title` varchar(255) COLLATE utf8_unicode_ci NOT NULL,
+  `imdb_id` varchar(100) COLLATE utf8_unicode_ci NOT NULL,
   `user_id` int(11) NOT NULL,
   `created` datetime NOT NULL,
   `modified` datetime NOT NULL
@@ -41,4 +41,3 @@ ALTER TABLE `seen_lists`
 --
 ALTER TABLE `seen_lists`
   MODIFY `id` int(11) NOT NULL AUTO_INCREMENT;
-```
