@@ -9,6 +9,7 @@
 |created| datetime |
 |modified| datetime |
 
+```
 --
 -- テーブルの構造 `seen_lists`
 --
@@ -41,3 +42,4 @@ ALTER TABLE `seen_lists`
 --
 ALTER TABLE `seen_lists`
   MODIFY `id` int(11) NOT NULL AUTO_INCREMENT;
+```
