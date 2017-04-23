@@ -4,6 +4,7 @@
 |----|---|
 |id  | |
 |title||
+|imdb||
 |user_id||
 |created| datetime |
 |modified| datetime |
