@@ -30,16 +30,12 @@ CREATE TABLE `like_quotes` (
 -- Indexes for table `quotes`
 --
 ```
-ALTER TABLE `quotes`
+ALTER TABLE `like_quotes`
   ADD PRIMARY KEY (`id`);
 ```
 
 --
--- AUTO_INCREMENT for dumped tables
---
-
---
--- AUTO_INCREMENT for table `quotes`
+-- AUTO_INCREMENT for table `like_quotes`
 --
 ```
 ALTER TABLE `quotes`
