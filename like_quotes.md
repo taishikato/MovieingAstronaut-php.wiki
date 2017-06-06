@@ -38,6 +38,6 @@ ALTER TABLE `like_quotes`
 -- AUTO_INCREMENT for table `like_quotes`
 --
 ```
-ALTER TABLE `quotes`
+ALTER TABLE `like_quotes`
   MODIFY `id` int(11) NOT NULL AUTO_INCREMENT;
 ```
