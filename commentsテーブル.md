@@ -12,7 +12,7 @@
 --
 -- テーブルの構造 `comments`
 --
-
+```
 CREATE TABLE `comments` (
   `id` int(11) NOT NULL,
   `content` varchar(255) COLLATE utf8_unicode_ci NOT NULL,
@@ -21,6 +21,7 @@ CREATE TABLE `comments` (
   `created` datetime NOT NULL,
   `modified` datetime NOT NULL
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8 COLLATE=utf8_unicode_ci;
+```
 
 --
 -- Indexes for dumped tables
@@ -29,8 +30,10 @@ CREATE TABLE `comments` (
 --
 -- Indexes for table `comments`
 --
+```
 ALTER TABLE `comments`
   ADD PRIMARY KEY (`id`);
+```
 
 --
 -- AUTO_INCREMENT for dumped tables
@@ -39,5 +42,7 @@ ALTER TABLE `comments`
 --
 -- AUTO_INCREMENT for table `comments`
 --
+```
 ALTER TABLE `comments`
   MODIFY `id` int(11) NOT NULL AUTO_INCREMENT;
+```
